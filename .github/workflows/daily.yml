@@ -1,13 +1,13 @@
-name: UK YT Leads
+name: AUS YT Leads
 on:
   schedule:
-    # 1 run a day at 03:00 UTC (8:00 AM Pakistan Time, UTC+5). GitHub may start it a few minutes late.
-    - cron: '0 3 * * *'
+    # 1 run a day at 05:00 UTC (10:00 AM Pakistan Time, UTC+5). GitHub may start it a few minutes late.
+    - cron: '0 5 * * *'
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: uk-yt-leads-single-writer
+  group: aus-new-zealand-yt-leads-single-writer
   cancel-in-progress: false
 jobs:
   collect:
